@@ -8,27 +8,31 @@
 
 > 全网最简单、猴子都能懂的GTA6-PC教程！
 
-**最新工具包：2026-1206（已更新内置提示词，大家以后可以直接问千问有没有更新。）**
+**最新工具包：2026-1207（已更新内置提示词，大家以后可以直接问千问有没有更新。）**
 
 ![](https://www.mikon.ink/_mikon_images/i/2026/12/01/6b0dcb74cbcc3.webp)
 
 ## 实测
 
-12.05日实测截图：使用larp兼容层、开启了2倍帧生成和dlss，其他设置默认，光追开启。
+12.07日实测截图：使用larp兼容层、开启了2倍帧生成和dlss，其他设置默认，光追开启。
 
-这次这个真的牛逼，帧数已经能30帧以上了，而且渲染错误也特别小，只有微小的卡顿了，现在这个已经能正常玩了！
+这次这个真的牛逼，帧数已经能30帧以上了，而且我测试的过程中没有遇到渲染错误！没有遇到渲染错误！
 
-1080p：
+卡顿也很少发生！
 
-![](https://www.mikon.ink/_mikon_images/i/2026/12/06/6b153690dd900.webp)
+现在这个已经能做到正常玩了！而且帧数比30帧高，已经是比肩主机体验了！
 
-2k：
+1080p 2x帧生成 dlss性能：
 
-![](https://www.mikon.ink/_mikon_images/i/2026/12/06/6b1536e2d7c0f.webp)
+![](https://www.mikon.ink/_mikon_images/i/2026/12/07/6b168fc5288c5.webp)
 
-4k：
+2k 2x帧生成 dlss性能：
 
-![](https://www.mikon.ink/_mikon_images/i/2026/12/06/6b1536ffd1855.webp)
+![](https://www.mikon.ink/_mikon_images/i/2026/12/07/6b16900b75597.webp)
+
+4k 2x帧生成 dlss性能：
+
+![](https://www.mikon.ink/_mikon_images/i/2026/12/07/6b168fe74a1a8.webp)
 
 ## 教程
 
